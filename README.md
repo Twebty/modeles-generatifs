@@ -1,5 +1,5 @@
 # TP : Modèles Génératifs avec PyTorch (MNIST)
-
+Réalisé par Najoua Mouaddab
 Ce dépôt contient l'implémentation, l'entraînement et l'évaluation comparative des principales familles de **modèles génératifs profonds** appliqués au jeu de données **MNIST** ($28 \times 28$ pixels en niveaux de gris), réalisés avec **PyTorch** et gérés avec **uv**.
 
 ## 📋 Contenu du TP (`Modeles_generatifs_mnist.ipynb`)
@@ -88,13 +88,6 @@ uv add ipykernel torch torchvision matplotlib numpy torcheval pandas
 
 ```
 
-### 3. Lancer le Notebook
-
-1. Ouvrir le dossier dans **VS Code**.
-
-2. Ouvrir `Modeles_generatifs_mnist.ipynb`.
-
-3. Sélectionner l'environnement virtuel `.venv` comme noyau Jupyter (*Select Kernel*) et exécuter les cellules.
 
 ## 📁 Structure du Projet
 
